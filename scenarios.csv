@@ -1,0 +1,4 @@
+scenario,revenue_growth,ebitda_margin,ocf_to_ebitda,capex_outflow
+Downside,-0.10,0.30,0.40,60000
+Base,-0.05,0.34,0.55,56000
+Upside,0.02,0.38,0.70,56000

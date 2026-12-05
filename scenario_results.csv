@@ -1,0 +1,4 @@
+scenario,revenue,ebitda,operating_cash_flow,capex_outflow,cash_flow_proxy,opening_net_debt_to_scenario_ebitda
+Downside,300049.2,90014.76,36005.9,60000.0,-23994.1,2.571689
+Base,316718.6,107684.32,59226.38,56000.0,3226.38,2.149709
+Upside,340055.76,129221.19,90454.83,56000.0,34454.83,1.791424
